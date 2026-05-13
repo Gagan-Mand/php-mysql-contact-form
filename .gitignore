@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local environment files
+.env
+.env.*
+
+# Composer dependencies, if added later
+vendor/
+
+# Editor settings
+.vscode/
+.idea/
